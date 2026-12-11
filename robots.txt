@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minjuuuun.github.io/singapore-companies-directory/sitemap.xml
